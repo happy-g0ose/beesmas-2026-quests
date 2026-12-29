@@ -1,0 +1,296 @@
+{
+  "generatedAt": "2026-12-26T07:20:36.562Z",
+  "source": "Bee Swarm Simulator live (place 1537690962, placeVersion 1996)",
+  "xmas2026DeadlineUnix": 1803880799,
+  "xmas2026DeadlineUTC": "2027-03-01T05:59:59.000Z",
+  "beebear26Quests": [
+    {
+      "id": "BeeBear26_1",
+      "displayName": "Beesmas Begins",
+      "npc": "Bee Bear 2026",
+      "requires": null,
+      "tasks": [
+        "Make 1,000 Honey.",
+        "Collect 250 White Pollen.",
+        "Collect 250 Red Pollen.",
+        "Collect 5 Snowflakes."
+      ],
+      "rewards": [
+        "2,000 Honey",
+        "5 Ticket",
+        "1 Whirligig",
+        "1 Royal Jelly",
+        "1 Gingerbread Bear"
+      ]
+    },
+    {
+      "id": "BeeBear26_2",
+      "displayName": "The Basics of Beesmas",
+      "npc": "Bee Bear 2026",
+      "requires": "BeeBear26_1",
+      "tasks": [
+        "Collect 5,000 Pollen.",
+        "Collect 25 Tokens in the Clover Field.",
+        "Collect 25 Tokens in the Mushroom Field.",
+        "Use a Royal Jelly.",
+        "Feed any Treat to a Bee."
+      ],
+      "rewards": [
+        "20,000 Honey",
+        "1 Ticket",
+        "1 Present",
+        "1 Gingerbread Bear"
+      ]
+    },
+    {
+      "id": "BeeBear26_3",
+      "displayName": "Our First Delivery",
+      "npc": "Bee Bear 2026",
+      "requires": "BeeBear26_2",
+      "tasks": [
+        "Collect 25,000 Red Pollen.",
+        "Collect 50 Bloom Petals.",
+        "Collect 50 Snowflakes.",
+        "Defeat 5 Ladybugs.",
+        "Deliver a Present."
+      ],
+      "rewards": [
+        "100,000 Honey",
+        "1 Ticket",
+        "1 Slot Swapper",
+        "1 Gingerbread Bear"
+      ]
+    }
+  ],
+  "notes": [
+    "Only 3 BeeBear26 quests exist in Beesmas 2026 right now; BeeBear2026Init has a Repeat Dialogue: 'Silly ol' Onett is running behind. But worry not -- the rest of my quests are coming soon!'",
+    "Bee Bear's 2026 catalog (RS.BundleTypes.BeeBearsCatalog26) has 32 bundles/items for Snowflakes and Gingerbread Bears.",
+    "Existing site content unchanged vs live: 15 Xmas26 quests, 17 ornament types (16 shown on site; Steering Wheel hidden), 17 GivePresent 2026 actions (same as site)."
+  ],
+  "beebearCatalog26": [
+    {
+      "name": "Xmas Battlecry Bundle 26",
+      "displayName": "Battlecry Bundle",
+      "cost": "25 GingerbreadBear",
+      "desc": "1 Toy Horn, 25 Stingers, 5 Ant Passes, 3 Robo Passes, 1 Gifted Rage Bee Egg",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Beesmas Bean Bundle 26",
+      "displayName": "Beesmas Bean Bundle",
+      "cost": "25000 Snowflake",
+      "desc": "5 Festive Beans, 25 Magic Beans, 100 Jelly Beans",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Beesmas Blooms 26",
+      "displayName": "Beesmas Blooms",
+      "cost": "75 GingerbreadBear",
+      "desc": "25 Bloom Shakers. Grows Blooms in the field you're standing in, which grant buff-giving Petals.",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Beesmas Tree Bundle 26",
+      "displayName": "Beesmas Tree Bundle",
+      "cost": "150 Snowflake + 150 GingerbreadBear",
+      "desc": "1 Beesmas Tree Hat, 10 Super Smoothies, 10 Glitters, 50 Whirligigs, 50 Neonberries",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Big Boostin' Bundle 26",
+      "displayName": "Big Boostin' Bundle",
+      "cost": "1000 Snowflake + 50 GingerbreadBear",
+      "desc": "5 Marshmallow Bees, 5 White Balloons, 10 Purple Potions, 10 Bloom Shakers, 10 Glitters",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Diamond Egg 26",
+      "displayName": "Diamond Egg",
+      "cost": "1000 Snowflake",
+      "desc": "Hatches into a Legendary or Mythic Bee!",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Drummer Boy Bundle 26",
+      "displayName": "Drummer Boy Bundle",
+      "cost": "1000 Snowflake + 100 GingerbreadBear",
+      "desc": "1 Toy Drum, 10 Loaded Dice, 25 Tropical Drinks, 50 Neonberries, 1 Gifted Demo Bee Egg",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Festive Planter 26",
+      "displayName": "Festive Planter",
+      "cost": "750 Snowflake",
+      "desc": "Grows in about 4 hours of playtime. Grants many rewards and x3 Nectar!",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Flying Festive Bee Sticker 26",
+      "displayName": "Flying Festive Bee Sticker",
+      "cost": "20000 Snowflake",
+      "desc": "A Sticker that can be stuck to your hive.",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Gifted Diamond Egg 26",
+      "displayName": "Gifted Diamond Egg",
+      "cost": "15000 Snowflake",
+      "desc": "Hatches into a Gifted Legendary or Mythic Bee!",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Gifted Gold Egg 26",
+      "displayName": "Gifted Gold Egg",
+      "cost": "100 GingerbreadBear",
+      "desc": "Hatches into a Gifted Epic, Legendary, or Mythic Bee!",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Gifted Mythic Egg 26",
+      "displayName": "Gifted Mythic Egg",
+      "cost": "10000 Snowflake + 150 GingerbreadBear",
+      "desc": "Hatches into a random Gifted Mythic Bee!",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Gifted Silver Egg 26",
+      "displayName": "Gifted Silver Egg",
+      "cost": "2500 Snowflake + 10 GingerbreadBear",
+      "desc": "Hatches into a Gifted Rare, Epic, Legendary, or Mythic Bee!",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Gold Egg 26",
+      "displayName": "Gold Egg",
+      "cost": "10 GingerbreadBear",
+      "desc": "Hatches into an Epic, Legendary, or Mythic Bee!",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Gumdrops Bundle 26",
+      "displayName": "Sticky Bundle",
+      "cost": "100 Snowflake + 4 GingerbreadBear",
+      "desc": "1 Marshmallow Bee (Candy), 3 Glues, 5 Royal Jellies, 200 Gumdrops",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Moondust Bundle 26",
+      "displayName": "Moondust Bundle",
+      "cost": "25 Snowflake",
+      "desc": "1 Glitter, 10 Moon Charms, 1 Royal Jelly.",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Mythic Egg 26",
+      "displayName": "Mythic Egg",
+      "cost": "500 Snowflake + 100 GingerbreadBear",
+      "desc": "Hatches into a random Mythic Bee!",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Present 26",
+      "displayName": "Present",
+      "cost": "250 Snowflake + 10 GingerbreadBear",
+      "desc": "A festively wrapped gift. Exchange it with an NPC for prizes!",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Puppy's Reindeer Antlers 26",
+      "displayName": "Puppy's Reindeer Antlers",
+      "cost": "150 GingerbreadBear",
+      "desc": "A magical Beequip that enhances Puppy Bee's \"Fetch\" and teaches it \"Focus\"!",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Purple Presents Pack 26",
+      "displayName": "Purpleasant Pack",
+      "cost": "10000 Snowflake",
+      "desc": "25 Purple Potions, 50 Red Extracts, 50 Blue Extracts, 10 Slot Swappers, 1 Motivating Vial",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Random Beesmas Light 26",
+      "displayName": "Random Beesmas Light",
+      "cost": "400 Snowflake",
+      "desc": "A Beesmas Light sticker that can be stuck to the hive. Color is chosen at random.",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Red Balloon Bundle 26",
+      "displayName": "Red Balloon Bundle",
+      "cost": "5 GingerbreadBear",
+      "desc": "3 Red Balloons, 10 Red Extracts, 100 Strawberries, 1 Rascal Bee Jelly",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Runes of Ruin 26",
+      "displayName": "Runes of Ruin",
+      "cost": "200 GingerbreadBear",
+      "desc": "10 Rune Shards, 10 Caustic Waxes, 10 Atomic Treats, 1 Invigorating Vial, 1 Demon Bee Jelly",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Season's Assortment 26",
+      "displayName": "Season's Assortment",
+      "cost": "50 Snowflake + 5 GingerbreadBear",
+      "desc": "5 Oils, 5 Enzymes, 5 Hard Waxes, 5 Field Dice, 5 Micro-Converters",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Silent Night Bundle 26",
+      "displayName": "Silent Night Bundle",
+      "cost": "7500 Snowflake + 75 GingerbreadBear",
+      "desc": "10 Night Bells, 10 Swirled Waxes, 100 Honeysuckles, 1 Black Balloon, 1 Gifted Exhausted Bee Egg",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Silver Egg 26",
+      "displayName": "Silver Egg",
+      "cost": "25 Snowflake + 5 GingerbreadBear",
+      "desc": "Hatches into a Rare, Epic, Legendary, or Mythic Bee!",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Slot Swappers 26",
+      "displayName": "Slot Swappers",
+      "cost": "33 Snowflake + 3 GingerbreadBear",
+      "desc": "3 Slot Swappers. Used to swap the position of 2 bees in the hive.",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Star Treat 26",
+      "displayName": "Star Treat",
+      "cost": "10000 Snowflake",
+      "desc": "Turns a bee into a Gifted Bee!",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Super Smoothies 26",
+      "displayName": "50 Super Smoothies",
+      "cost": "500 GingerbreadBear",
+      "desc": "50 Super Smoothies! Grants many boosts for 20 minutes. ",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Turpentine Trial 26",
+      "displayName": "Wonderful Turpentine",
+      "cost": "25000 Snowflake + 250 GingerbreadBear",
+      "desc": "1 Turpentine, 10 Festive Planters, 10 Caustic Waxes, 10 Swirled Waxes, 25 Rune Shards, 50 Bloom Shakers",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Wavy Festive Hive Skin 26",
+      "displayName": "Wavy Festive Hive Skin",
+      "cost": "2500 Snowflake + 10 GingerbreadBear",
+      "desc": "A hive skin with undulating edges in the color scheme of Festive Bee!",
+      "limit": "1"
+    },
+    {
+      "name": "Xmas Winter Princess Pack 26",
+      "displayName": "Winter Princess Pack",
+      "cost": "3000 Snowflake",
+      "desc": "1 Snow Tiara, 1 Nectar Shower Vial, 3 Star Jellies, 3 White Balloons, 1 Diamond Bee Jelly",
+      "limit": "1"
+    }
+  ]
+}

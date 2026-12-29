@@ -1,0 +1,482 @@
+[
+  {
+    "n": 1,
+    "name": "Present",
+    "file": "01_Present.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 29547,
+    "bbox": [
+      35,
+      16,
+      202,
+      215
+    ],
+    "nonzero": 26452
+  },
+  {
+    "n": 2,
+    "name": "Moondust Bundle",
+    "file": "02_Moondust_Bundle.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 37161,
+    "bbox": [
+      16,
+      11,
+      214,
+      215
+    ],
+    "nonzero": 20605
+  },
+  {
+    "n": 3,
+    "name": "Slot Swappers",
+    "file": "03_Slot_Swappers.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 29754,
+    "bbox": [
+      16,
+      20,
+      214,
+      210
+    ],
+    "nonzero": 22793
+  },
+  {
+    "n": 4,
+    "name": "Red Balloon Bundle",
+    "file": "04_Red_Balloon_Bundle.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 39335,
+    "bbox": [
+      12,
+      12,
+      213,
+      215
+    ],
+    "nonzero": 28381
+  },
+  {
+    "n": 5,
+    "name": "Sticky Bundle",
+    "file": "05_Sticky_Bundle.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 51131,
+    "bbox": [
+      9,
+      13,
+      209,
+      217
+    ],
+    "nonzero": 31337
+  },
+  {
+    "n": 6,
+    "name": "Season's Assortment",
+    "file": "06_Season_s_Assortment.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 51252,
+    "bbox": [
+      8,
+      16,
+      212,
+      213
+    ],
+    "nonzero": 29785
+  },
+  {
+    "n": 7,
+    "name": "Battlecry Bundle",
+    "file": "07_Battlecry_Bundle.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 39794,
+    "bbox": [
+      7,
+      22,
+      210,
+      205
+    ],
+    "nonzero": 24126
+  },
+  {
+    "n": 8,
+    "name": "Festive Planter",
+    "file": "08_Festive_Planter.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 38789,
+    "bbox": [
+      7,
+      18,
+      205,
+      211
+    ],
+    "nonzero": 25787
+  },
+  {
+    "n": 9,
+    "name": "Beesmas Blooms",
+    "file": "09_Beesmas_Blooms.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 38746,
+    "bbox": [
+      20,
+      21,
+      218,
+      210
+    ],
+    "nonzero": 28836
+  },
+  {
+    "n": 10,
+    "name": "Winter Princess Pack",
+    "file": "10_Winter_Princess_Pack.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 55537,
+    "bbox": [
+      15,
+      9,
+      215,
+      213
+    ],
+    "nonzero": 30532
+  },
+  {
+    "n": 11,
+    "name": "Drummer Boy Bundle",
+    "file": "11_Drummer_Boy_Bundle.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 51102,
+    "bbox": [
+      13,
+      12,
+      217,
+      212
+    ],
+    "nonzero": 30087
+  },
+  {
+    "n": 12,
+    "name": "Runes of Ruin",
+    "file": "12_Runes_of_Ruin.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 63191,
+    "bbox": [
+      12,
+      13,
+      213,
+      211
+    ],
+    "nonzero": 30728
+  },
+  {
+    "n": 13,
+    "name": "Silent Night Bundle",
+    "file": "13_Silent_Night_Bundle.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 43097,
+    "bbox": [
+      10,
+      10,
+      212,
+      214
+    ],
+    "nonzero": 31772
+  },
+  {
+    "n": 14,
+    "name": "Beesmas Tree Bundle",
+    "file": "14_Beesmas_Tree_Bundle.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 48396,
+    "bbox": [
+      9,
+      20,
+      212,
+      207
+    ],
+    "nonzero": 23749
+  },
+  {
+    "n": 15,
+    "name": "Big Boostin' Bundle",
+    "file": "15_Big_Boostin_Bundle.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 49332,
+    "bbox": [
+      5,
+      15,
+      209,
+      207
+    ],
+    "nonzero": 26955
+  },
+  {
+    "n": 16,
+    "name": "Purpleasant Pack",
+    "file": "16_Purpleasant_Pack.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 52370,
+    "bbox": [
+      4,
+      13,
+      208,
+      212
+    ],
+    "nonzero": 28240
+  },
+  {
+    "n": 17,
+    "name": "Beesmas Bean Bundle",
+    "file": "17_Beesmas_Bean_Bundle.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 37433,
+    "bbox": [
+      16,
+      7,
+      221,
+      211
+    ],
+    "nonzero": 25780
+  },
+  {
+    "n": 18,
+    "name": "Puppy's Reindeer Antlers",
+    "file": "18_Puppy_s_Reindeer_Antlers.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 23869,
+    "bbox": [
+      18,
+      28,
+      216,
+      193
+    ],
+    "nonzero": 16794
+  },
+  {
+    "n": 19,
+    "name": "Wonderful Turpentine",
+    "file": "19_Wonderful_Turpentine.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 56498,
+    "bbox": [
+      16,
+      8,
+      214,
+      211
+    ],
+    "nonzero": 28995
+  },
+  {
+    "n": 20,
+    "name": "Silver Egg",
+    "file": "20_Silver_Egg.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 17157,
+    "bbox": [
+      22,
+      13,
+      203,
+      210
+    ],
+    "nonzero": 29042
+  },
+  {
+    "n": 21,
+    "name": "Gold Egg",
+    "file": "21_Gold_Egg.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 22112,
+    "bbox": [
+      20,
+      13,
+      201,
+      210
+    ],
+    "nonzero": 29042
+  },
+  {
+    "n": 22,
+    "name": "Diamond Egg",
+    "file": "22_Diamond_Egg.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 22696,
+    "bbox": [
+      18,
+      13,
+      199,
+      210
+    ],
+    "nonzero": 29044
+  },
+  {
+    "n": 23,
+    "name": "Mythic Egg",
+    "file": "23_Mythic_Egg.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 37640,
+    "bbox": [
+      19,
+      13,
+      197,
+      210
+    ],
+    "nonzero": 28511
+  },
+  {
+    "n": 24,
+    "name": "Gifted Silver Egg",
+    "file": "24_Gifted_Silver_Egg.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 26466,
+    "bbox": [
+      17,
+      13,
+      197,
+      210
+    ],
+    "nonzero": 28941
+  },
+  {
+    "n": 25,
+    "name": "Gifted Gold Egg",
+    "file": "25_Gifted_Gold_Egg.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 32088,
+    "bbox": [
+      30,
+      11,
+      210,
+      208
+    ],
+    "nonzero": 28931
+  },
+  {
+    "n": 26,
+    "name": "Gifted Diamond Egg",
+    "file": "26_Gifted_Diamond_Egg.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 30886,
+    "bbox": [
+      28,
+      11,
+      208,
+      208
+    ],
+    "nonzero": 28967
+  },
+  {
+    "n": 27,
+    "name": "Gifted Mythic Egg",
+    "file": "27_Gifted_Mythic_Egg.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 37966,
+    "bbox": [
+      26,
+      11,
+      205,
+      208
+    ],
+    "nonzero": 28562
+  },
+  {
+    "n": 28,
+    "name": "Star Treat",
+    "file": "28_Star_Treat.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 36520,
+    "bbox": [
+      14,
+      13,
+      213,
+      208
+    ],
+    "nonzero": 30361
+  },
+  {
+    "n": 29,
+    "name": "50 Super Smoothies",
+    "file": "29_50_Super_Smoothies.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 41953,
+    "bbox": [
+      18,
+      10,
+      205,
+      209
+    ],
+    "nonzero": 27498
+  },
+  {
+    "n": 30,
+    "name": "Random Beesmas Light",
+    "file": "30_Random_Beesmas_Light.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 19299,
+    "bbox": [
+      66,
+      45,
+      158,
+      189
+    ],
+    "nonzero": 9502
+  },
+  {
+    "n": 31,
+    "name": "Wavy Festive Hive Skin",
+    "file": "31_Wavy_Festive_Hive_Skin.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 35823,
+    "bbox": [
+      23,
+      14,
+      202,
+      208
+    ],
+    "nonzero": 23557
+  },
+  {
+    "n": 32,
+    "name": "Flying Festive Bee Sticker",
+    "file": "32_Flying_Festive_Bee_Sticker.png",
+    "width": 224,
+    "height": 224,
+    "bytes": 35823,
+    "bbox": [
+      17,
+      36,
+      195,
+      182
+    ],
+    "nonzero": 15994
+  }
+]
