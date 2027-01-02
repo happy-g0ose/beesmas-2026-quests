@@ -1,0 +1,766 @@
+[
+  {
+    "name": "Beesmas Begins",
+    "tasks": [
+      {
+        "Type": "Make Honey",
+        "Amount": 1000
+      },
+      {
+        "Type": "Collect Pollen",
+        "Amount": 250,
+        "Color": "White"
+      },
+      {
+        "Type": "Collect Pollen",
+        "Amount": 250,
+        "Color": "Red"
+      },
+      {
+        "Type": "Collect Items",
+        "Amount": 5,
+        "Item": "Snowflake"
+      }
+    ],
+    "rewards": [
+      {
+        "Category": "Honey",
+        "Amount": 2000
+      },
+      {
+        "Category": "Eggs",
+        "Type": "Ticket",
+        "Amount": 5
+      },
+      {
+        "Category": "Eggs",
+        "Type": "Whirligig",
+        "Amount": 1
+      },
+      {
+        "Category": "Eggs",
+        "Type": "RoyalJelly",
+        "Amount": 1
+      },
+      {
+        "Category": "Eggs",
+        "Type": "GingerbreadBear",
+        "Amount": 1
+      }
+    ]
+  },
+  {
+    "name": "The Basics of Beesmas",
+    "tasks": [
+      {
+        "Type": "Collect Pollen",
+        "Amount": 5000
+      },
+      {
+        "Type": "Collect Tokens",
+        "Amount": 25,
+        "Tag": "In Clover Field",
+        "Description": "Collect 25 Tokens in the Clover Field."
+      },
+      {
+        "Type": "Collect Tokens",
+        "Amount": 25,
+        "Tag": "In Mushroom Field",
+        "Description": "Collect 25 Tokens in the Mushroom Field."
+      },
+      {
+        "Type": "Use Items",
+        "Amount": 1,
+        "Item": "RoyalJelly",
+        "DescriptionOverride": "Use a Royal Jelly."
+      },
+      {
+        "Type": "Feed Treats",
+        "Amount": 1
+      }
+    ],
+    "rewards": [
+      {
+        "Category": "Honey",
+        "Amount": 20000
+      },
+      {
+        "Category": "Eggs",
+        "Type": "Ticket",
+        "Amount": 5
+      },
+      {
+        "Category": "Eggs",
+        "Type": "Present",
+        "Amount": 1
+      },
+      {
+        "Category": "Eggs",
+        "Type": "GingerbreadBear",
+        "Amount": 1
+      }
+    ]
+  },
+  {
+    "name": "Our First Delivery",
+    "tasks": [
+      {
+        "Type": "Collect Pollen",
+        "Amount": 25000,
+        "Color": "Red"
+      },
+      {
+        "Type": "Have Total",
+        "Amount": 50,
+        "Tag": [
+          "Petals",
+          "Caught",
+          "Any"
+        ],
+        "Description": "Collect 50 Bloom Petals.",
+        "Temporary": true
+      },
+      {
+        "Type": "Collect Items",
+        "Amount": 50,
+        "Item": "Snowflake"
+      },
+      {
+        "Type": "Defeat Monsters",
+        "Amount": 5,
+        "MonsterType": "Ladybug"
+      },
+      {
+        "Type": "Give Presents",
+        "Amount": 1
+      }
+    ],
+    "rewards": [
+      {
+        "Category": "Honey",
+        "Amount": 100000
+      },
+      {
+        "Category": "Eggs",
+        "Type": "Ticket",
+        "Amount": 5
+      },
+      {
+        "Category": "Eggs",
+        "Type": "Slot-Swapper",
+        "Amount": 1
+      },
+      {
+        "Category": "Eggs",
+        "Type": "GingerbreadBear",
+        "Amount": 1
+      }
+    ]
+  },
+  {
+    "name": "Beesmas Is A Business",
+    "tasks": [
+      {
+        "Type": "Make Honey",
+        "Amount": 200000
+      },
+      {
+        "Type": "Collect Pollen",
+        "Amount": 50000,
+        "Zone": "Spider Field"
+      },
+      {
+        "Type": "Collect Tokens",
+        "Amount": 250,
+        "Tag": "Honey"
+      },
+      {
+        "Type": "Have Total",
+        "Amount": 25,
+        "Tag": [
+          "Petals",
+          "Caught",
+          "Black"
+        ],
+        "Description": "Collect 25 Black Bloom Petals.",
+        "Temporary": true
+      },
+      {
+        "Type": "Collect Items",
+        "Amount": 25,
+        "Item": "Snowflake"
+      },
+      {
+        "Type": "Collect Items",
+        "Amount": 1,
+        "Item": "GingerbreadBear",
+        "DescriptionOverride": "Collect a Gingerbread Bear."
+      },
+      {
+        "Type": "Defeat Monsters",
+        "Amount": 2,
+        "MonsterType": "Spider"
+      },
+      {
+        "Type": "Purchase Bee Bear's Catalog Items",
+        "Amount": 1
+      },
+      {
+        "Type": "Have Items",
+        "Amount": 1,
+        "Item": "Xmas2026Tracker",
+        "DescriptionOverride": "Help a Character Decorate for Beesmas."
+      }
+    ],
+    "rewards": [
+      {
+        "Category": "Honey",
+        "Amount": 300000
+      },
+      {
+        "Category": "Eggs",
+        "Type": "Ticket",
+        "Amount": 5
+      },
+      {
+        "Category": "Eggs",
+        "Type": "Gumdrops",
+        "Amount": 25
+      },
+      {
+        "Category": "Eggs",
+        "Type": "GingerbreadBear",
+        "Amount": 1
+      },
+      {
+        "Category": "Eggs",
+        "Type": "Present",
+        "Amount": 1
+      }
+    ]
+  },
+  {
+    "name": "Sticky Season",
+    "tasks": [
+      {
+        "Type": "Collect Goo",
+        "Amount": 100000
+      },
+      {
+        "Type": "Collect Items",
+        "Amount": 50,
+        "Item": "Gumdrops"
+      },
+      {
+        "Type": "Use Items",
+        "Amount": 25,
+        "Item": "Strawberry",
+        "DescriptionOverride": "Feed 25 Strawberries to your bees."
+      },
+      {
+        "Type": "Collect Tokens",
+        "Amount": 10,
+        "Tag": "Sparkles"
+      },
+      {
+        "Type": "Have Total",
+        "Amount": 5,
+        "Tag": [
+          "Stickers",
+          "AnyReceived"
+        ],
+        "Description": "Collect 5 Stickers (without Trading).",
+        "Temporary": true
+      },
+      {
+        "Type": "Sticker Stack Height",
+        "Amount": 3,
+        "DescriptionOverride": "Stick 3 Stickers to the Sticker Stack."
+      },
+      {
+        "Type": "Have Total",
+        "Amount": 1,
+        "Tag": "StickersPlaced",
+        "Description": "Stick a Sticker to your hive.",
+        "Temporary": true
+      }
+    ],
+    "rewards": [
+      {
+        "Category": "Honey",
+        "Amount": 500000
+      },
+      {
+        "Category": "Eggs",
+        "Type": "Ticket",
+        "Amount": 5
+      },
+      {
+        "Category": "Eggs",
+        "Type": "StarJelly",
+        "Amount": 1
+      },
+      {
+        "Category": "Eggs",
+        "Type": "Micro-Converter",
+        "Amount": 1
+      },
+      {
+        "Category": "Eggs",
+        "Type": "Slot-Swapper",
+        "Amount": 1
+      },
+      {
+        "Category": "Eggs",
+        "Type": "GingerbreadBear",
+        "Amount": 1
+      }
+    ]
+  },
+  {
+    "name": "Snow Swappers",
+    "tasks": [
+      {
+        "Type": "Collect Pollen",
+        "Amount": 200000,
+        "Zone": "Clover Field"
+      },
+      {
+        "Type": "Collect Pollen",
+        "Amount": 100000,
+        "Zone": "Pineapple Patch"
+      },
+      {
+        "Type": "Collect Items",
+        "Amount": 100,
+        "Item": "Snowflake"
+      },
+      {
+        "Type": "Have Total",
+        "Amount": 20,
+        "Tag": "FieldBoostStacks",
+        "Description": "Apply 20 Stacks of Field Boosts.",
+        "Temporary": true
+      },
+      {
+        "Type": "Collect Items",
+        "Amount": 1,
+        "Item": "Slot-Swapper",
+        "DescriptionOverride": "Collect a Slot Swapper."
+      },
+      {
+        "Type": "Use Items",
+        "Amount": 1,
+        "Item": "Slot-Swapper",
+        "DescriptionOverride": "Use a Slot Swapper."
+      },
+      {
+        "Type": "Discover Hive Combos",
+        "Amount": 1
+      },
+      {
+        "Type": "Use Toy",
+        "Amount": 1,
+        "Toy": "Honey Wreath",
+        "DescriptionOverride": "Admire Black Bear's Honey Wreath."
+      }
+    ],
+    "rewards": [
+      {
+        "Category": "Honey",
+        "Amount": 1000000
+      },
+      {
+        "Category": "Eggs",
+        "Type": "Ticket",
+        "Amount": 5
+      },
+      {
+        "Category": "Eggs",
+        "Type": "BloomShaker",
+        "Amount": 1
+      },
+      {
+        "Category": "Eggs",
+        "Type": "Present",
+        "Amount": 1
+      },
+      {
+        "Category": "Eggs",
+        "Type": "GingerbreadBear",
+        "Amount": 2
+      }
+    ]
+  },
+  {
+    "name": "Up On The Bamboo Top",
+    "tasks": [
+      {
+        "Type": "Collect Pollen",
+        "Amount": 500000,
+        "Color": "White"
+      },
+      {
+        "Type": "Collect Pollen",
+        "Amount": 500000,
+        "Zone": "Bamboo Field"
+      },
+      {
+        "Type": "Defeat Monsters",
+        "Amount": 25,
+        "MonsterType": "Rhino Beetle"
+      },
+      {
+        "Type": "Have Total",
+        "Amount": 20,
+        "Tag": [
+          "RuneAnomalies",
+          "BambooShootsGrown"
+        ],
+        "Description": "Grow 20 Bamboo Shoots.",
+        "Temporary": true
+      },
+      {
+        "Type": "Collect Items",
+        "Amount": 10,
+        "Item": "FieldDice"
+      },
+      {
+        "Type": "Collect Items",
+        "Amount": 5,
+        "Item": "Neonberry"
+      },
+      {
+        "Type": "Collect Items",
+        "Amount": 25,
+        "Item": "Snowflake",
+        "Source": "Snowbear"
+      },
+      {
+        "Type": "Give Presents",
+        "Amount": 2
+      }
+    ],
+    "rewards": [
+      {
+        "Category": "Honey",
+        "Amount": 2500000
+      },
+      {
+        "Category": "Eggs",
+        "Type": "Ticket",
+        "Amount": 5
+      },
+      {
+        "Category": "Eggs",
+        "Type": "RuneShards",
+        "Amount": 1
+      },
+      {
+        "Category": "Eggs",
+        "Type": "Neonberry",
+        "Amount": 1
+      },
+      {
+        "Category": "Eggs",
+        "Type": "GingerbreadBear",
+        "Amount": 2
+      }
+    ]
+  },
+  {
+    "name": "Beesmas Is Beaming",
+    "tasks": [
+      {
+        "Type": "Collect Pollen",
+        "Amount": 1500000,
+        "Zone": "Sunflower Field"
+      },
+      {
+        "Type": "Have Total",
+        "Amount": 10,
+        "Tag": [
+          "RuneAnomalies",
+          "SunflowerBeamsLevelUps"
+        ],
+        "Description": "Level up the Sunflower Beams 10 times.",
+        "Temporary": true
+      },
+      {
+        "Type": "Collect Items",
+        "Amount": 100,
+        "Item": "SunflowerSeed"
+      },
+      {
+        "Type": "Collect Tokens",
+        "Amount": 10,
+        "Tag": "Sticker Sprout"
+      },
+      {
+        "Type": "Collect Items",
+        "Amount": 10,
+        "Item": "Oil"
+      },
+      {
+        "Type": "Collect Items",
+        "Amount": 10,
+        "Item": "GingerbreadBear"
+      },
+      {
+        "Type": "Use Toy",
+        "Amount": 2,
+        "Toy": "Gingerbread House",
+        "DescriptionOverride": "Check Mother Bear's Gingerbread House 2 times."
+      },
+      {
+        "Type": "Purchase Bee Bear's Catalog Items",
+        "Amount": 2
+      }
+    ],
+    "rewards": [
+      {
+        "Category": "Honey",
+        "Amount": 5000000
+      },
+      {
+        "Category": "Eggs",
+        "Type": "Ticket",
+        "Amount": 5
+      },
+      {
+        "Category": "Eggs",
+        "Type": "Honeysuckle",
+        "Amount": 25
+      },
+      {
+        "Category": "Eggs",
+        "Type": "GingerbreadBear",
+        "Amount": 2
+      },
+      {
+        "Category": "Eggs",
+        "Type": "Present",
+        "Amount": 1
+      }
+    ]
+  },
+  {
+    "name": "Catching The Festive Feeling",
+    "tasks": [
+      {
+        "Type": "Collect Pollen",
+        "Amount": 3000000,
+        "Color": "Red"
+      },
+      {
+        "Type": "Collect Tokens",
+        "Amount": 50,
+        "Tag": "Lob",
+        "Description": "Catch 50 Lobs."
+      },
+      {
+        "Type": "Have Total",
+        "Amount": 1,
+        "Tag": [
+          "Blooms",
+          "DefeatedByLvl",
+          "6"
+        ],
+        "Description": "Pop a level 6+ Bloom.",
+        "Temporary": true
+      },
+      {
+        "Type": "Have Total",
+        "Amount": 50,
+        "Tag": [
+          "Petals",
+          "Caught",
+          "Violet"
+        ],
+        "Description": "Collect 50 Violet Bloom Petals.",
+        "Temporary": true
+      },
+      {
+        "Type": "Collect Items",
+        "Amount": 25,
+        "Item": "Stinger"
+      },
+      {
+        "Type": "Have Total",
+        "Amount": 1,
+        "Tag": [
+          "RuneAnomalies",
+          "RosebudReachedLevel",
+          "6"
+        ],
+        "Description": "Level up the Rosebud to level 6.",
+        "Temporary": true
+      },
+      {
+        "Type": "Have Total",
+        "Amount": 50,
+        "Tag": [
+          "RuneAnomalies",
+          "BramblesDefeated"
+        ],
+        "Description": "Defeat 50 Brambles.",
+        "Temporary": true
+      },
+      {
+        "Type": "Defeat Monsters",
+        "Amount": 10,
+        "MonsterType": "Scorpion"
+      },
+      {
+        "Type": "Collect Tokens",
+        "Amount": 8,
+        "Tag": "Stocking"
+      }
+    ],
+    "rewards": [
+      {
+        "Category": "Honey",
+        "Amount": 10000000
+      },
+      {
+        "Category": "Eggs",
+        "Type": "Ticket",
+        "Amount": 5
+      },
+      {
+        "Category": "Eggs",
+        "Type": "Slot-Swapper",
+        "Amount": 1
+      },
+      {
+        "Category": "Eggs",
+        "Type": "MagicBean",
+        "Amount": 3
+      },
+      {
+        "Category": "Eggs",
+        "Type": "GingerbreadBear",
+        "Amount": 2
+      }
+    ]
+  },
+  {
+    "name": "Hero Of The Honeydays",
+    "tasks": [
+      {
+        "Type": "Collect Pollen",
+        "Amount": 7500000,
+        "Color": "White"
+      },
+      {
+        "Type": "Collect Pollen",
+        "Amount": 1000000,
+        "Zone": "Pine Tree Forest"
+      },
+      {
+        "Type": "Have Total",
+        "Amount": 10000,
+        "Tag": [
+          "DamageDealtByBee",
+          "Brave"
+        ],
+        "Description": "Deal 10,000 Damage with Brave Bees.",
+        "Temporary": true
+      },
+      {
+        "Type": "Collect Nectar",
+        "Amount": 7200
+      },
+      {
+        "Type": "Have Total",
+        "Amount": 25,
+        "Tag": [
+          "RuneAnomalies",
+          "Completed"
+        ],
+        "Description": "Complete 25 Anomalies.",
+        "Temporary": true
+      },
+      {
+        "Type": "Collect Items",
+        "Amount": 250,
+        "Item": "Bitterberry"
+      },
+      {
+        "Type": "Have Total",
+        "Amount": 10000,
+        "Tag": [
+          "DamageDealtBySource",
+          "ClassicFirebrand"
+        ],
+        "Description": "Deal 10,000 Damage with the Firebrand in Retro Swarm Challenge.",
+        "Temporary": true
+      },
+      {
+        "Type": "Have Total",
+        "Amount": 1,
+        "Tag": [
+          "ClassicEvent",
+          "RoundsCompletions",
+          "8"
+        ],
+        "Description": "Complete round 8 in Retro Swarm Challenge.",
+        "Temporary": true
+      },
+      {
+        "Type": "Have Total",
+        "Amount": 3,
+        "Tag": [
+          "RuneAnomalies",
+          "RanksCompleted",
+          "BambooShoots"
+        ],
+        "Description": "Rank up your Bamboo Anomaly to Rank 4."
+      },
+      {
+        "Type": "Defeat Monsters",
+        "Amount": 3,
+        "MonsterType": "Werewolf"
+      },
+      {
+        "Type": "Defeat Snowbear",
+        "Amount": 7
+      },
+      {
+        "Type": "Give Presents",
+        "Amount": 5
+      }
+    ],
+    "rewards": [
+      {
+        "Category": "Honey",
+        "Amount": 25000000
+      },
+      {
+        "Category": "Sticker",
+        "Type": "Ticket Voucher",
+        "Amount": 1
+      },
+      {
+        "Category": "Eggs",
+        "Type": "FestivePlanter",
+        "Amount": 1
+      },
+      {
+        "Category": "Eggs",
+        "Type": "RuneShards",
+        "Amount": 1
+      },
+      {
+        "Category": "Eggs",
+        "Type": "GingerbreadBear",
+        "Amount": 2
+      },
+      {
+        "Category": "Eggs",
+        "Type": "Present",
+        "Amount": 1
+      }
+    ]
+  }
+]
